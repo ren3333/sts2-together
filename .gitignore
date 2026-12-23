@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/README.md
+!/build.ps1
+!/src/
+!/src/Link.cs
+!/scripts/
+!/scripts/seat.py
+!/scripts/together.py
+!/tests/
+!/tests/test_client.py
+!/SKILL.md
